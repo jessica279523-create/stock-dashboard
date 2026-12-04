@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-03 14:59:00",
-  "data_date": "2026-12-03",
+  "generated_at": "2026-12-04 22:41:09",
+  "data_date": "2026-12-04",
   "holdings": [
     {
       "code": "3231",
       "name": "緯創",
       "shares": 400,
       "cost": 146.5,
-      "price": 167.0,
-      "change": 2.0,
-      "pct": 1.2121212121212122,
-      "market_value": 66800.0,
-      "pl": 8200.0,
-      "pl_pct": 13.993174061433447,
-      "pe": 11.4,
-      "dividend_yield": 3.33
+      "price": 164.0,
+      "change": -3.0,
+      "pct": -1.7964071856287425,
+      "market_value": 65600.0,
+      "pl": 7000.0,
+      "pl_pct": 11.945392491467576,
+      "pe": 11.2,
+      "dividend_yield": 3.29
     },
     {
       "code": "2330",
       "name": "台積電",
       "shares": 50,
       "cost": 2415.0,
-      "price": 2315.0,
-      "change": 5.0,
-      "pct": 0.21645021645021645,
-      "market_value": 115750.0,
-      "pl": -5000.0,
-      "pl_pct": -4.140786749482402,
-      "pe": 23.8,
+      "price": 2260.0,
+      "change": -55.0,
+      "pct": -2.375809935205184,
+      "market_value": 113000.0,
+      "pl": -7750.0,
+      "pl_pct": -6.418219461697723,
+      "pe": 22.6,
       "dividend_yield": 1.04
     },
     {
@@ -35,276 +35,276 @@
       "name": "力積電",
       "shares": 500,
       "cost": 61.6,
-      "price": 54.8,
-      "change": 2.0,
-      "pct": 3.787878787878788,
-      "market_value": 27400.0,
-      "pl": -3400.0,
-      "pl_pct": -11.03896103896104,
-      "pe": 10.6,
-      "dividend_yield": 44.0
+      "price": 52.9,
+      "change": -1.8999999999999986,
+      "pct": -3.4671532846715305,
+      "market_value": 26450.0,
+      "pl": -4350.0,
+      "pl_pct": -14.123376623376624,
+      "pe": 10.3,
+      "dividend_yield": 42.0
     }
   ],
   "watchlist": [
     {
-      "code": "2328",
-      "name": "廣宇",
-      "sector": "電子代工/零組件",
-      "price": 43.65,
-      "change": 3.9499999999999957,
-      "pct": 9.94962216624684,
-      "pe": 118.0,
-      "dividend_yield": 2.27
+      "code": "2892",
+      "name": "第一金",
+      "sector": "金融",
+      "price": 38.0,
+      "change": 0.10000000000000142,
+      "pct": 0.2638522427440671,
+      "pe": 20.3,
+      "dividend_yield": 3.43
     },
     {
-      "code": "2301",
-      "name": "光寶科",
-      "sector": "電子代工/零組件",
-      "price": 230.0,
-      "change": 20.5,
-      "pct": 9.785202863961814,
-      "pe": 22.4,
-      "dividend_yield": 4.77
-    },
-    {
-      "code": "2327",
-      "name": "國巨",
-      "sector": "電子代工/零組件",
-      "price": 399.5,
-      "change": 25.5,
-      "pct": 6.8181818181818175,
-      "pe": 22.7,
-      "dividend_yield": 1.6
+      "code": "2609",
+      "name": "陽明",
+      "sector": "航運",
+      "price": 57.7,
+      "change": -0.5999999999999943,
+      "pct": -1.0291595197255479,
+      "pe": 7.2,
+      "dividend_yield": 3.43
     },
     {
       "code": "2603",
       "name": "長榮",
       "sector": "航運",
-      "price": 269.5,
-      "change": 13.5,
-      "pct": 5.2734375,
-      "pe": 7.4,
-      "dividend_yield": 6.25
+      "price": 266.5,
+      "change": -3.0,
+      "pct": -1.1131725417439702,
+      "pe": 7.3,
+      "dividend_yield": 5.94
+    },
+    {
+      "code": "2886",
+      "name": "兆豐金",
+      "sector": "金融",
+      "price": 47.45,
+      "change": -0.5499999999999972,
+      "pct": -1.1458333333333273,
+      "pe": 20.5,
+      "dividend_yield": 3.65
+    },
+    {
+      "code": "2801",
+      "name": "彰銀",
+      "sector": "金融",
+      "price": 25.7,
+      "change": -0.3000000000000007,
+      "pct": -1.1538461538461564,
+      "pe": 16.9,
+      "dividend_yield": 3.08
+    },
+    {
+      "code": "1101",
+      "name": "台泥",
+      "sector": "傳產",
+      "price": 24.7,
+      "change": -0.3000000000000007,
+      "pct": -1.2000000000000028,
+      "pe": 85.2,
+      "dividend_yield": 3.2
+    },
+    {
+      "code": "1216",
+      "name": "統一",
+      "sector": "民生消費",
+      "price": 75.7,
+      "change": -1.0,
+      "pct": -1.3037809647979137,
+      "pe": 17.8,
+      "dividend_yield": 3.91
     },
     {
       "code": "2344",
       "name": "華邦電",
       "sector": "半導體",
-      "price": 120.0,
-      "change": 6.0,
-      "pct": 5.263157894736842,
-      "pe": 7.5,
-      "dividend_yield": 2.19
+      "price": 118.0,
+      "change": -2.0,
+      "pct": -1.6666666666666667,
+      "pe": 7.4,
+      "dividend_yield": 2.08
     },
     {
-      "code": "3481",
-      "name": "群創",
-      "sector": "面板",
-      "price": 37.0,
-      "change": 1.3999999999999986,
-      "pct": 3.932584269662917,
-      "pe": 21.3,
-      "dividend_yield": 2.81
+      "code": "2324",
+      "name": "仁寶",
+      "sector": "電子代工/零組件",
+      "price": 26.3,
+      "change": -0.5500000000000007,
+      "pct": -2.0484171322160174,
+      "pe": 12.7,
+      "dividend_yield": 4.1
     },
     {
-      "code": "2409",
-      "name": "友達",
-      "sector": "面板",
-      "price": 26.8,
-      "change": 0.9000000000000021,
-      "pct": 3.474903474903483,
-      "pe": 335.0,
-      "dividend_yield": 1.54
+      "code": "2328",
+      "name": "廣宇",
+      "sector": "電子代工/零組件",
+      "price": 42.75,
+      "change": -0.8999999999999986,
+      "pct": -2.0618556701030895,
+      "pe": 112.5,
+      "dividend_yield": 2.06
     },
     {
       "code": "1718",
       "name": "中纖",
       "sector": "傳產",
-      "price": 8.22,
-      "change": 0.27000000000000046,
-      "pct": 3.396226415094345,
-      "pe": 17.1,
+      "price": 8.05,
+      "change": -0.16999999999999993,
+      "pct": -2.0681265206812642,
+      "pe": 16.4,
       "dividend_yield": 0.0
     },
     {
       "code": "6116",
       "name": "彩晶",
       "sector": "面板",
-      "price": 11.85,
-      "change": 0.34999999999999964,
-      "pct": 3.0434782608695623,
-      "pe": 35.9,
+      "price": 11.6,
+      "change": -0.25,
+      "pct": -2.109704641350211,
+      "pe": 35.2,
       "dividend_yield": 0.0
-    },
-    {
-      "code": "2324",
-      "name": "仁寶",
-      "sector": "電子代工/零組件",
-      "price": 26.85,
-      "change": 0.6500000000000021,
-      "pct": 2.4809160305343596,
-      "pe": 13.0,
-      "dividend_yield": 4.2
     },
     {
       "code": "2103",
       "name": "台橡",
       "sector": "傳產",
-      "price": 20.7,
-      "change": 0.5,
-      "pct": 2.4752475247524752,
-      "pe": 7.0,
-      "dividend_yield": 1.34
-    },
-    {
-      "code": "2356",
-      "name": "英業達",
-      "sector": "電子代工/零組件",
-      "price": 43.0,
-      "change": 1.0,
-      "pct": 2.380952380952381,
-      "pe": 14.3,
-      "dividend_yield": 4.76
-    },
-    {
-      "code": "2609",
-      "name": "陽明",
-      "sector": "航運",
-      "price": 58.3,
-      "change": 1.1999999999999957,
-      "pct": 2.101576182136595,
-      "pe": 7.1,
-      "dividend_yield": 3.5
-    },
-    {
-      "code": "2303",
-      "name": "聯電",
-      "sector": "半導體",
-      "price": 94.7,
-      "change": 1.7999999999999972,
-      "pct": 1.937567276641547,
-      "pe": 14.1,
-      "dividend_yield": 2.81
+      "price": 20.25,
+      "change": -0.4499999999999993,
+      "pct": -2.173913043478257,
+      "pe": 6.9,
+      "dividend_yield": 1.3
     },
     {
       "code": "2317",
       "name": "鴻海",
       "sector": "電子代工/零組件",
-      "price": 228.0,
-      "change": 4.0,
-      "pct": 1.7857142857142856,
-      "pe": 13.9,
-      "dividend_yield": 3.2
-    },
-    {
-      "code": "2615",
-      "name": "萬海",
-      "sector": "航運",
-      "price": 106.5,
-      "change": 1.5,
-      "pct": 1.4285714285714286,
-      "pe": 5.9,
-      "dividend_yield": 2.86
-    },
-    {
-      "code": "1216",
-      "name": "統一",
-      "sector": "民生消費",
-      "price": 76.7,
-      "change": 0.9000000000000057,
-      "pct": 1.1873350923482926,
-      "pe": 18.3,
-      "dividend_yield": 3.96
-    },
-    {
-      "code": "2801",
-      "name": "彰銀",
-      "sector": "金融",
-      "price": 26.0,
-      "change": 0.25,
-      "pct": 0.9708737864077669,
-      "pe": 17.1,
-      "dividend_yield": 3.11
-    },
-    {
-      "code": "00757",
-      "name": "統一FANG+",
-      "sector": "ETF",
-      "price": 132.0,
-      "change": 1.0500000000000114,
-      "pct": 0.801832760595656,
-      "pe": 23.3,
-      "dividend_yield": 0.0
-    },
-    {
-      "code": "2892",
-      "name": "第一金",
-      "sector": "金融",
-      "price": 37.9,
-      "change": 0.0,
-      "pct": 0.0,
-      "pe": 20.3,
-      "dividend_yield": 3.43
-    },
-    {
-      "code": "1101",
-      "name": "台泥",
-      "sector": "傳產",
-      "price": 25.0,
-      "change": -0.05000000000000071,
-      "pct": -0.19960079840319644,
-      "pe": 86.2,
-      "dividend_yield": 3.19
-    },
-    {
-      "code": "2618",
-      "name": "長榮航",
-      "sector": "航運",
-      "price": 46.75,
-      "change": -0.10000000000000142,
-      "pct": -0.21344717182497633,
-      "pe": 9.6,
-      "dividend_yield": 4.27
+      "price": 223.0,
+      "change": -5.0,
+      "pct": -2.1929824561403506,
+      "pe": 13.6,
+      "dividend_yield": 3.15
     },
     {
       "code": "2610",
       "name": "華航",
       "sector": "航運",
-      "price": 21.65,
-      "change": -0.20000000000000284,
-      "pct": -0.9153318077803334,
-      "pe": 9.5,
-      "dividend_yield": 3.73
+      "price": 21.15,
+      "change": -0.5,
+      "pct": -2.3094688221709005,
+      "pe": 8.7,
+      "dividend_yield": 3.76
     },
     {
-      "code": "2882",
-      "name": "國泰金",
-      "sector": "金融",
-      "price": 100.5,
-      "change": -1.5,
-      "pct": -1.4705882352941175,
-      "pe": 15.0,
-      "dividend_yield": 3.43
+      "code": "2615",
+      "name": "萬海",
+      "sector": "航運",
+      "price": 104.0,
+      "change": -2.5,
+      "pct": -2.3474178403755865,
+      "pe": 5.7,
+      "dividend_yield": 2.82
     },
     {
       "code": "2891",
       "name": "中信金",
       "sector": "金融",
-      "price": 65.2,
-      "change": -1.2999999999999972,
-      "pct": -1.9548872180451087,
-      "pe": 16.3,
-      "dividend_yield": 3.76
+      "price": 63.6,
+      "change": -1.6000000000000014,
+      "pct": -2.453987730061352,
+      "pe": 15.9,
+      "dividend_yield": 3.83
     },
     {
-      "code": "2886",
-      "name": "兆豐金",
-      "sector": "金融",
-      "price": 48.0,
-      "change": -1.0,
-      "pct": -2.0408163265306123,
+      "code": "2356",
+      "name": "英業達",
+      "sector": "電子代工/零組件",
+      "price": 41.85,
+      "change": -1.1499999999999986,
+      "pct": -2.6744186046511595,
+      "pe": 13.9,
+      "dividend_yield": 4.65
+    },
+    {
+      "code": "2409",
+      "name": "友達",
+      "sector": "面板",
+      "price": 26.0,
+      "change": -0.8000000000000007,
+      "pct": -2.9850746268656745,
+      "pe": 325.0,
+      "dividend_yield": 1.49
+    },
+    {
+      "code": "00757",
+      "name": "統一FANG+",
+      "sector": "ETF",
+      "price": 127.65,
+      "change": -4.349999999999994,
+      "pct": -3.295454545454541,
+      "pe": 22.5,
+      "dividend_yield": 0.0
+    },
+    {
+      "code": "3481",
+      "name": "群創",
+      "sector": "面板",
+      "price": 35.75,
+      "change": -1.25,
+      "pct": -3.3783783783783785,
       "pe": 19.9,
-      "dividend_yield": 3.57
+      "dividend_yield": 2.7
+    },
+    {
+      "code": "2303",
+      "name": "聯電",
+      "sector": "半導體",
+      "price": 91.5,
+      "change": -3.200000000000003,
+      "pct": -3.3790918690601934,
+      "pe": 13.7,
+      "dividend_yield": 2.75
+    },
+    {
+      "code": "2327",
+      "name": "國巨",
+      "sector": "電子代工/零組件",
+      "price": 384.0,
+      "change": -15.5,
+      "pct": -3.879849812265332,
+      "pe": 21.0,
+      "dividend_yield": 1.5
+    },
+    {
+      "code": "2882",
+      "name": "國泰金",
+      "sector": "金融",
+      "price": 96.6,
+      "change": -3.9000000000000057,
+      "pct": -3.8805970149253786,
+      "pe": 14.4,
+      "dividend_yield": 3.48
+    },
+    {
+      "code": "2618",
+      "name": "長榮航",
+      "sector": "航運",
+      "price": 44.85,
+      "change": -1.8999999999999986,
+      "pct": -4.06417112299465,
+      "pe": 9.2,
+      "dividend_yield": 4.28
+    },
+    {
+      "code": "2301",
+      "name": "光寶科",
+      "sector": "電子代工/零組件",
+      "price": 218.0,
+      "change": -12.0,
+      "pct": -5.217391304347826,
+      "pe": 20.4,
+      "dividend_yield": 4.35
     }
   ],
   "indices": [
@@ -312,25 +312,20 @@
       "code": "^TWII",
       "name": "加權指數",
       "mis_code": "tse_t00.tw",
-      "price": 42043.09,
-      "change": 791.0799999999945,
-      "pct": 1.91767625383586
+      "price": 40963.46,
+      "change": -1079.6299999999974,
+      "pct": -2.5679130625270346
     },
     {
       "code": "^TWOII",
       "name": "櫃檯指數(OTC)",
       "mis_code": "otc_o00.tw",
-      "price": 324.92,
-      "change": 14.0,
-      "pct": 4.502765984819246
+      "price": 317.9,
+      "change": -7.020000000000039,
+      "pct": -2.160531823218035
     }
   ],
   "history": [
-    {
-      "date": "2026-07-28",
-      "total_value": 209900.0,
-      "total_pl_pct": -0.11896264572924102
-    },
     {
       "date": "2026-07-29",
       "total_value": 203000.0,
@@ -775,6 +770,11 @@
       "date": "2026-12-03",
       "total_value": 209950.0,
       "total_pl_pct": -0.09517011658339282
+    },
+    {
+      "date": "2026-12-04",
+      "total_value": 205050.0,
+      "total_pl_pct": -2.426837972876517
     }
   ],
   "details": {
@@ -782,24 +782,16 @@
       "fundamentals": {
         "long_name": "Wistron Corporation",
         "industry": "Computer Hardware",
-        "pe": 11.4,
-        "dividend_yield": 3.33,
+        "pe": 11.2,
+        "dividend_yield": 3.29,
         "eps": 14.6,
         "revenue": 3611776778240,
         "gross_margin": 5.62,
         "profit_margin": 1.41,
         "roe": 29.69,
-        "market_cap": 572783656960
+        "market_cap": 562494111744
       },
       "price_history": [
-        {
-          "date": "2026-09-03",
-          "open": 188.0,
-          "high": 196.0,
-          "low": 186.5,
-          "close": 188.5,
-          "volume": 95906564
-        },
         {
           "date": "2026-09-04",
           "open": 195.5,
@@ -1286,7 +1278,15 @@
           "high": 167.0,
           "low": 161.5,
           "close": 167.0,
-          "volume": 20337244
+          "volume": 20201258
+        },
+        {
+          "date": "2026-12-04",
+          "open": 169.0,
+          "high": 169.5,
+          "low": 164.0,
+          "close": 164.0,
+          "volume": 16122354
         }
       ],
       "dividends": [
@@ -1328,24 +1328,16 @@
       "fundamentals": {
         "long_name": "Taiwan Semiconductor Manufacturing Company Limited",
         "industry": "Semiconductors",
-        "pe": 23.8,
+        "pe": 22.6,
         "dividend_yield": 1.04,
-        "eps": 97.47,
+        "eps": 99.84,
         "revenue": 4944817553408,
         "gross_margin": 65.85,
         "profit_margin": 51.12,
         "roe": 41.86,
-        "market_cap": 60033425473536
+        "market_cap": 58607148204032
       },
       "price_history": [
-        {
-          "date": "2026-09-03",
-          "open": 2378.0,
-          "high": 2392.96,
-          "low": 2373.01,
-          "close": 2382.99,
-          "volume": 12602565
-        },
         {
           "date": "2026-09-04",
           "open": 2407.91,
@@ -1832,7 +1824,15 @@
           "high": 2330.0,
           "low": 2280.0,
           "close": 2315.0,
-          "volume": 24796753
+          "volume": 23715527
+        },
+        {
+          "date": "2026-12-04",
+          "open": 2330.0,
+          "high": 2335.0,
+          "low": 2255.0,
+          "close": 2260.0,
+          "volume": 28030849
         }
       ],
       "dividends": [
@@ -1874,24 +1874,16 @@
       "fundamentals": {
         "long_name": "Powerchip Semiconductor Manufacturing Corporation",
         "industry": "Semiconductors",
-        "pe": 10.6,
-        "dividend_yield": 44.0,
+        "pe": 10.3,
+        "dividend_yield": 42.0,
         "eps": 5.16,
         "revenue": 64700678144,
         "gross_margin": 26.61,
         "profit_margin": 36.12,
         "roe": 21.58,
-        "market_cap": 261232885760
+        "market_cap": 252175548416
       },
       "price_history": [
-        {
-          "date": "2026-09-03",
-          "open": 71.2,
-          "high": 72.0,
-          "low": 67.5,
-          "close": 67.8,
-          "volume": 114009391
-        },
         {
           "date": "2026-09-04",
           "open": 69.3,
@@ -2378,7 +2370,15 @@
           "high": 55.0,
           "low": 52.5,
           "close": 54.8,
-          "volume": 51261316
+          "volume": 51162214
+        },
+        {
+          "date": "2026-12-04",
+          "open": 56.3,
+          "high": 56.8,
+          "low": 52.5,
+          "close": 52.9,
+          "volume": 62555214
         }
       ],
       "dividends": [
@@ -2412,24 +2412,16 @@
       "fundamentals": {
         "long_name": "Winbond Electronics Corporation",
         "industry": "Semiconductors",
-        "pe": 7.5,
-        "dividend_yield": 2.19,
+        "pe": 7.4,
+        "dividend_yield": 2.08,
         "eps": 16.0,
         "revenue": 207052210176,
         "gross_margin": 62.45,
         "profit_margin": 35.39,
         "roe": 44.38,
-        "market_cap": 540000026624
+        "market_cap": 531000033280
       },
       "price_history": [
-        {
-          "date": "2026-09-03",
-          "open": 178.21,
-          "high": 182.14,
-          "low": 164.96,
-          "close": 165.94,
-          "volume": 158023835
-        },
         {
           "date": "2026-09-04",
           "open": 170.85,
@@ -2916,7 +2908,15 @@
           "high": 121.0,
           "low": 112.5,
           "close": 120.0,
-          "volume": 50312677
+          "volume": 50151264
+        },
+        {
+          "date": "2026-12-04",
+          "open": 124.0,
+          "high": 125.0,
+          "low": 115.0,
+          "close": 118.0,
+          "volume": 63559623
         }
       ],
       "dividends": [
@@ -2958,24 +2958,16 @@
       "fundamentals": {
         "long_name": "United Microelectronics Corporation",
         "industry": "Semiconductors",
-        "pe": 14.1,
-        "dividend_yield": 2.81,
+        "pe": 13.7,
+        "dividend_yield": 2.75,
         "eps": 6.7,
         "revenue": 265819226112,
         "gross_margin": 31.71,
         "profit_margin": 31.95,
         "roe": 20.37,
-        "market_cap": 1187440361472
+        "market_cap": 1147315683328
       },
       "price_history": [
-        {
-          "date": "2026-09-03",
-          "open": 127.5,
-          "high": 129.0,
-          "low": 123.0,
-          "close": 125.0,
-          "volume": 138008048
-        },
         {
           "date": "2026-09-04",
           "open": 128.5,
@@ -3462,7 +3454,15 @@
           "high": 94.9,
           "low": 92.0,
           "close": 94.7,
-          "volume": 66757349
+          "volume": 66338481
+        },
+        {
+          "date": "2026-12-04",
+          "open": 95.8,
+          "high": 96.4,
+          "low": 91.0,
+          "close": 91.5,
+          "volume": 92923504
         }
       ],
       "dividends": [
@@ -3504,24 +3504,16 @@
       "fundamentals": {
         "long_name": "Evergreen Marine Corporation (Taiwan) Ltd.",
         "industry": "Marine Shipping",
-        "pe": 7.4,
-        "dividend_yield": 6.25,
+        "pe": 7.3,
+        "dividend_yield": 5.94,
         "eps": 36.59,
         "revenue": 424142077952,
         "gross_margin": 25.74,
         "profit_margin": 18.74,
         "roe": 13.59,
-        "market_cap": 583479066624
+        "market_cap": 576983924736
       },
       "price_history": [
-        {
-          "date": "2026-09-03",
-          "open": 234.5,
-          "high": 239.5,
-          "low": 232.5,
-          "close": 239.0,
-          "volume": 9009873
-        },
         {
           "date": "2026-09-04",
           "open": 238.0,
@@ -4008,7 +4000,15 @@
           "high": 270.0,
           "low": 254.0,
           "close": 269.5,
-          "volume": 17783750
+          "volume": 17409668
+        },
+        {
+          "date": "2026-12-04",
+          "open": 270.0,
+          "high": 271.0,
+          "low": 264.0,
+          "close": 266.5,
+          "volume": 9938630
         }
       ],
       "dividends": [
@@ -4050,24 +4050,16 @@
       "fundamentals": {
         "long_name": "Yang Ming Marine Transport Corporation",
         "industry": "Marine Shipping",
-        "pe": 7.1,
-        "dividend_yield": 3.5,
-        "eps": 8.22,
+        "pe": 7.2,
+        "dividend_yield": 3.43,
+        "eps": 8.02,
         "revenue": 186023198720,
         "gross_margin": 19.8,
         "profit_margin": 15.06,
         "roe": 8.49,
-        "market_cap": 203589664768
+        "market_cap": 201494413312
       },
       "price_history": [
-        {
-          "date": "2026-09-03",
-          "open": 57.6,
-          "high": 58.6,
-          "low": 57.2,
-          "close": 57.8,
-          "volume": 34852280
-        },
         {
           "date": "2026-09-04",
           "open": 58.0,
@@ -4554,7 +4546,15 @@
           "high": 58.6,
           "low": 57.0,
           "close": 58.3,
-          "volume": 9615720
+          "volume": 9572627
+        },
+        {
+          "date": "2026-12-04",
+          "open": 58.3,
+          "high": 58.8,
+          "low": 57.5,
+          "close": 57.7,
+          "volume": 5604710
         }
       ],
       "dividends": [
@@ -4596,24 +4596,16 @@
       "fundamentals": {
         "long_name": "Wan Hai Lines Ltd.",
         "industry": "Marine Shipping",
-        "pe": 5.9,
-        "dividend_yield": 2.86,
+        "pe": 5.7,
+        "dividend_yield": 2.82,
         "eps": 18.16,
         "revenue": 169538224128,
         "gross_margin": 33.66,
         "profit_margin": 30.09,
         "roe": 17.96,
-        "market_cap": 298854580224
+        "market_cap": 291839213568
       },
       "price_history": [
-        {
-          "date": "2026-09-03",
-          "open": 114.0,
-          "high": 118.0,
-          "low": 113.0,
-          "close": 115.5,
-          "volume": 19516732
-        },
         {
           "date": "2026-09-04",
           "open": 115.0,
@@ -5100,7 +5092,15 @@
           "high": 108.0,
           "low": 101.0,
           "close": 106.5,
-          "volume": 25832724
+          "volume": 25777038
+        },
+        {
+          "date": "2026-12-04",
+          "open": 107.0,
+          "high": 107.5,
+          "low": 103.5,
+          "close": 104.0,
+          "volume": 8997099
         }
       ],
       "dividends": [
@@ -5142,24 +5142,16 @@
       "fundamentals": {
         "long_name": "EVA Airways Corp.",
         "industry": "Airlines",
-        "pe": 9.6,
-        "dividend_yield": 4.27,
+        "pe": 9.2,
+        "dividend_yield": 4.28,
         "eps": 4.88,
         "revenue": 252026191872,
         "gross_margin": 20.81,
         "profit_margin": 10.54,
         "roe": 19.17,
-        "market_cap": 252470771712
+        "market_cap": 242209931264
       },
       "price_history": [
-        {
-          "date": "2026-09-03",
-          "open": 42.45,
-          "high": 42.95,
-          "low": 42.15,
-          "close": 42.8,
-          "volume": 26327944
-        },
         {
           "date": "2026-09-04",
           "open": 42.75,
@@ -5646,7 +5638,15 @@
           "high": 47.0,
           "low": 46.05,
           "close": 46.75,
-          "volume": 22734331
+          "volume": 22693329
+        },
+        {
+          "date": "2026-12-04",
+          "open": 46.85,
+          "high": 46.95,
+          "low": 44.65,
+          "close": 44.85,
+          "volume": 26592448
         }
       ],
       "dividends": [
@@ -5688,9 +5688,9 @@
       "fundamentals": {
         "long_name": "China Airlines, Ltd.",
         "industry": "Airlines",
-        "pe": 9.5,
-        "dividend_yield": 3.73,
-        "eps": 2.28,
+        "pe": 8.7,
+        "dividend_yield": 3.76,
+        "eps": 2.44,
         "revenue": 240101998592,
         "gross_margin": 16.66,
         "profit_margin": 6.12,
@@ -5698,14 +5698,6 @@
         "market_cap": null
       },
       "price_history": [
-        {
-          "date": "2026-09-03",
-          "open": 20.45,
-          "high": 20.65,
-          "low": 20.45,
-          "close": 20.55,
-          "volume": 17107957
-        },
         {
           "date": "2026-09-04",
           "open": 20.55,
@@ -6192,7 +6184,15 @@
           "high": 21.85,
           "low": 21.35,
           "close": 21.65,
-          "volume": 23902125
+          "volume": 23894157
+        },
+        {
+          "date": "2026-12-04",
+          "open": 21.75,
+          "high": 21.9,
+          "low": 21.1,
+          "close": 21.15,
+          "volume": 21743431
         }
       ],
       "dividends": [
@@ -6241,17 +6241,9 @@
         "gross_margin": 0.0,
         "profit_margin": 40.56,
         "roe": 10.99,
-        "market_cap": 544981843968
+        "market_cap": 546419769344
       },
       "price_history": [
-        {
-          "date": "2026-09-03",
-          "open": 36.25,
-          "high": 37.1,
-          "low": 36.1,
-          "close": 36.85,
-          "volume": 38327979
-        },
         {
           "date": "2026-09-04",
           "open": 36.95,
@@ -6738,7 +6730,15 @@
           "high": 39.0,
           "low": 37.25,
           "close": 37.9,
-          "volume": 83321939
+          "volume": 82861048
+        },
+        {
+          "date": "2026-12-04",
+          "open": 37.9,
+          "high": 39.0,
+          "low": 37.4,
+          "close": 38.0,
+          "volume": 79247675
         }
       ],
       "dividends": [
@@ -6780,24 +6780,16 @@
       "fundamentals": {
         "long_name": "Mega Financial Holding Co., Ltd.",
         "industry": "Banks - Regional",
-        "pe": 19.9,
-        "dividend_yield": 3.57,
-        "eps": 2.41,
+        "pe": 20.5,
+        "dividend_yield": 3.65,
+        "eps": 2.31,
         "revenue": 85870075904,
         "gross_margin": 0.0,
         "profit_margin": 46.1,
         "roe": 10.01,
-        "market_cap": 712002174976
+        "market_cap": 703843794944
       },
       "price_history": [
-        {
-          "date": "2026-09-03",
-          "open": 49.0,
-          "high": 50.8,
-          "low": 48.9,
-          "close": 50.4,
-          "volume": 37511644
-        },
         {
           "date": "2026-09-04",
           "open": 50.8,
@@ -7284,7 +7276,15 @@
           "high": 49.3,
           "low": 47.7,
           "close": 48.0,
-          "volume": 53404828
+          "volume": 53227038
+        },
+        {
+          "date": "2026-12-04",
+          "open": 48.0,
+          "high": 48.4,
+          "low": 47.45,
+          "close": 47.45,
+          "volume": 15074595
         }
       ],
       "dividends": [
@@ -7326,24 +7326,16 @@
       "fundamentals": {
         "long_name": "Cathay Financial Holding Co., Ltd.",
         "industry": "Insurance - Life",
-        "pe": 15.0,
-        "dividend_yield": 3.43,
+        "pe": 14.4,
+        "dividend_yield": 3.48,
         "eps": 6.7,
-        "revenue": 734551146496,
-        "gross_margin": 45.65,
-        "profit_margin": 33.28,
-        "roe": null,
-        "market_cap": 1474255519744
+        "revenue": 928910671872,
+        "gross_margin": 27.25,
+        "profit_margin": 14.59,
+        "roe": 12.99,
+        "market_cap": 1417045606400
       },
       "price_history": [
-        {
-          "date": "2026-09-03",
-          "open": 110.5,
-          "high": 115.0,
-          "low": 109.5,
-          "close": 112.5,
-          "volume": 35456458
-        },
         {
           "date": "2026-09-04",
           "open": 113.0,
@@ -7830,7 +7822,15 @@
           "high": 103.5,
           "low": 97.2,
           "close": 100.5,
-          "volume": 78072661
+          "volume": 77825873
+        },
+        {
+          "date": "2026-12-04",
+          "open": 100.0,
+          "high": 100.0,
+          "low": 96.2,
+          "close": 96.6,
+          "volume": 48698685
         }
       ],
       "dividends": [
@@ -7872,24 +7872,16 @@
       "fundamentals": {
         "long_name": "Chang Hwa Commercial Bank, Ltd.",
         "industry": "Banks - Regional",
-        "pe": 17.1,
-        "dividend_yield": 3.11,
+        "pe": 16.9,
+        "dividend_yield": 3.08,
         "eps": 1.52,
         "revenue": 46847954944,
         "gross_margin": 0.0,
         "profit_margin": 44.81,
         "roe": 9.46,
-        "market_cap": 313565151232
+        "market_cap": 309947105280
       },
       "price_history": [
-        {
-          "date": "2026-09-03",
-          "open": 25.7,
-          "high": 26.9,
-          "low": 25.7,
-          "close": 26.6,
-          "volume": 46394106
-        },
         {
           "date": "2026-09-04",
           "open": 26.6,
@@ -8376,7 +8368,15 @@
           "high": 26.25,
           "low": 25.4,
           "close": 26.0,
-          "volume": 17236582
+          "volume": 17171589
+        },
+        {
+          "date": "2026-12-04",
+          "open": 25.95,
+          "high": 26.15,
+          "low": 25.6,
+          "close": 25.7,
+          "volume": 12811139
         }
       ],
       "dividends": [
@@ -8418,24 +8418,16 @@
       "fundamentals": {
         "long_name": "CTBC Financial Holding Co., Ltd.",
         "industry": "Banks - Regional",
-        "pe": 16.3,
-        "dividend_yield": 3.76,
+        "pe": 15.9,
+        "dividend_yield": 3.83,
         "eps": 4.0,
         "revenue": 564932968448,
         "gross_margin": 68.07,
         "profit_margin": 18.09,
         "roe": 16.27,
-        "market_cap": 1282870738944
+        "market_cap": 1251389341696
       },
       "price_history": [
-        {
-          "date": "2026-09-03",
-          "open": 66.6,
-          "high": 68.0,
-          "low": 66.3,
-          "close": 67.5,
-          "volume": 36954260
-        },
         {
           "date": "2026-09-04",
           "open": 67.3,
@@ -8922,7 +8914,15 @@
           "high": 65.9,
           "low": 63.9,
           "close": 65.2,
-          "volume": 93541662
+          "volume": 93022151
+        },
+        {
+          "date": "2026-12-04",
+          "open": 65.3,
+          "high": 65.4,
+          "low": 63.6,
+          "close": 63.6,
+          "volume": 45144601
         }
       ],
       "dividends": [
@@ -8964,24 +8964,16 @@
       "fundamentals": {
         "long_name": "HannStar Display Corporation",
         "industry": "Electronic Components",
-        "pe": 35.9,
+        "pe": 35.2,
         "dividend_yield": 0.0,
         "eps": 0.33,
         "revenue": 11420305408,
         "gross_margin": -13.79,
         "profit_margin": 8.15,
         "roe": 2.59,
-        "market_cap": 33875062784
+        "market_cap": 33160398848
       },
       "price_history": [
-        {
-          "date": "2026-09-03",
-          "open": 14.35,
-          "high": 15.0,
-          "low": 13.9,
-          "close": 13.9,
-          "volume": 45801337
-        },
         {
           "date": "2026-09-04",
           "open": 14.25,
@@ -9468,7 +9460,15 @@
           "high": 11.85,
           "low": 11.45,
           "close": 11.85,
-          "volume": 8321685
+          "volume": 8307143
+        },
+        {
+          "date": "2026-12-04",
+          "open": 11.95,
+          "high": 12.0,
+          "low": 11.55,
+          "close": 11.6,
+          "volume": 7088953
         }
       ],
       "dividends": [
@@ -9506,24 +9506,16 @@
       "fundamentals": {
         "long_name": "AUO Corporation",
         "industry": "Electronic Components",
-        "pe": 335.0,
-        "dividend_yield": 1.54,
+        "pe": 325.0,
+        "dividend_yield": 1.49,
         "eps": 0.08,
         "revenue": 276939538432,
         "gross_margin": 11.46,
         "profit_margin": 0.21,
         "roe": 1.02,
-        "market_cap": 202262249472
+        "market_cap": 196224581632
       },
       "price_history": [
-        {
-          "date": "2026-09-03",
-          "open": 26.9,
-          "high": 28.85,
-          "low": 26.55,
-          "close": 26.55,
-          "volume": 439804224
-        },
         {
           "date": "2026-09-04",
           "open": 27.35,
@@ -10010,7 +10002,15 @@
           "high": 26.85,
           "low": 25.6,
           "close": 26.8,
-          "volume": 95581520
+          "volume": 95802819
+        },
+        {
+          "date": "2026-12-04",
+          "open": 27.0,
+          "high": 27.25,
+          "low": 25.65,
+          "close": 26.0,
+          "volume": 95150891
         }
       ],
       "dividends": [
@@ -10052,24 +10052,16 @@
       "fundamentals": {
         "long_name": "Innolux Corporation",
         "industry": "Electronic Components",
-        "pe": 21.3,
-        "dividend_yield": 2.81,
-        "eps": 1.74,
+        "pe": 19.9,
+        "dividend_yield": 2.7,
+        "eps": 1.8,
         "revenue": 244664320000,
         "gross_margin": 13.32,
         "profit_margin": 5.65,
         "roe": 6.3,
-        "market_cap": 295600291840
+        "market_cap": 285613817856
       },
       "price_history": [
-        {
-          "date": "2026-09-03",
-          "open": 49.85,
-          "high": 52.4,
-          "low": 48.1,
-          "close": 48.1,
-          "volume": 363907104
-        },
         {
           "date": "2026-09-04",
           "open": 49.0,
@@ -10556,7 +10548,15 @@
           "high": 37.0,
           "low": 35.2,
           "close": 37.0,
-          "volume": 79589511
+          "volume": 79629397
+        },
+        {
+          "date": "2026-12-04",
+          "open": 37.4,
+          "high": 38.05,
+          "low": 35.35,
+          "close": 35.75,
+          "volume": 100772392
         }
       ],
       "dividends": [
@@ -10598,24 +10598,16 @@
       "fundamentals": {
         "long_name": "Compal Electronics, Inc.",
         "industry": "Computer Hardware",
-        "pe": 13.0,
-        "dividend_yield": 4.2,
+        "pe": 12.7,
+        "dividend_yield": 4.1,
         "eps": 2.07,
         "revenue": 873227812864,
         "gross_margin": 4.96,
         "profit_margin": 1.04,
         "roe": 7.36,
-        "market_cap": 114303926272
+        "market_cap": 111962505216
       },
       "price_history": [
-        {
-          "date": "2026-09-03",
-          "open": 40.0,
-          "high": 40.55,
-          "low": 38.7,
-          "close": 38.75,
-          "volume": 57050309
-        },
         {
           "date": "2026-09-04",
           "open": 39.0,
@@ -11102,7 +11094,15 @@
           "high": 26.95,
           "low": 25.85,
           "close": 26.85,
-          "volume": 38881145
+          "volume": 38822845
+        },
+        {
+          "date": "2026-12-04",
+          "open": 27.3,
+          "high": 27.5,
+          "low": 26.25,
+          "close": 26.3,
+          "volume": 39957749
         }
       ],
       "dividends": [
@@ -11144,24 +11144,16 @@
       "fundamentals": {
         "long_name": "Inventec Corporation",
         "industry": "Computer Hardware",
-        "pe": 14.3,
-        "dividend_yield": 4.76,
+        "pe": 13.9,
+        "dividend_yield": 4.65,
         "eps": 3.01,
         "revenue": 913554472960,
         "gross_margin": 4.58,
         "profit_margin": 1.2,
         "roe": 14.45,
-        "market_cap": 154261422080
+        "market_cap": 150135816192
       },
       "price_history": [
-        {
-          "date": "2026-09-03",
-          "open": 67.5,
-          "high": 68.1,
-          "low": 64.8,
-          "close": 65.0,
-          "volume": 15910386
-        },
         {
           "date": "2026-09-04",
           "open": 66.3,
@@ -11648,7 +11640,15 @@
           "high": 43.25,
           "low": 41.85,
           "close": 43.0,
-          "volume": 11320071
+          "volume": 11243455
+        },
+        {
+          "date": "2026-12-04",
+          "open": 43.15,
+          "high": 43.5,
+          "low": 41.7,
+          "close": 41.85,
+          "volume": 13040562
         }
       ],
       "dividends": [
@@ -11690,24 +11690,16 @@
       "fundamentals": {
         "long_name": "Lite-On Technology Corporation",
         "industry": "Computer Hardware",
-        "pe": 22.4,
-        "dividend_yield": 4.77,
-        "eps": 10.27,
+        "pe": 20.4,
+        "dividend_yield": 4.35,
+        "eps": 10.67,
         "revenue": 197870174208,
         "gross_margin": 24.39,
         "profit_margin": 11.21,
         "roe": 24.39,
-        "market_cap": 521893838848
+        "market_cap": 494664581120
       },
       "price_history": [
-        {
-          "date": "2026-09-03",
-          "open": 321.5,
-          "high": 325.5,
-          "low": 296.5,
-          "close": 299.0,
-          "volume": 37447262
-        },
         {
           "date": "2026-09-04",
           "open": 308.0,
@@ -12194,7 +12186,15 @@
           "high": 230.0,
           "low": 208.5,
           "close": 230.0,
-          "volume": 28341734
+          "volume": 28022216
+        },
+        {
+          "date": "2026-12-04",
+          "open": 230.0,
+          "high": 233.5,
+          "low": 217.5,
+          "close": 218.0,
+          "volume": 21283920
         }
       ],
       "dividends": [
@@ -12236,24 +12236,16 @@
       "fundamentals": {
         "long_name": "Yageo Corporation",
         "industry": "Electronic Components",
-        "pe": 22.7,
-        "dividend_yield": 1.6,
-        "eps": 17.6,
+        "pe": 21.0,
+        "dividend_yield": 1.5,
+        "eps": 18.26,
         "revenue": 168121729024,
         "gross_margin": 38.89,
         "profit_margin": 21.5,
         "roe": 20.66,
-        "market_cap": 822688350208
+        "market_cap": 790769303552
       },
       "price_history": [
-        {
-          "date": "2026-09-03",
-          "open": 545.0,
-          "high": 545.0,
-          "low": 511.0,
-          "close": 511.0,
-          "volume": 30945145
-        },
         {
           "date": "2026-09-04",
           "open": 535.0,
@@ -12740,7 +12732,15 @@
           "high": 404.5,
           "low": 377.5,
           "close": 399.5,
-          "volume": 41568741
+          "volume": 40826694
+        },
+        {
+          "date": "2026-12-04",
+          "open": 409.5,
+          "high": 416.0,
+          "low": 380.5,
+          "close": 384.0,
+          "volume": 38981159
         }
       ],
       "dividends": [
@@ -12782,24 +12782,16 @@
       "fundamentals": {
         "long_name": "Pan-International Industrial Corp.",
         "industry": "Electronic Components",
-        "pe": 118.0,
-        "dividend_yield": 2.27,
-        "eps": 0.37,
+        "pe": 112.5,
+        "dividend_yield": 2.06,
+        "eps": 0.38,
         "revenue": 21233301504,
         "gross_margin": 9.52,
         "profit_margin": 0.92,
         "roe": 1.04,
-        "market_cap": 22625816576
+        "market_cap": 22159302656
       },
       "price_history": [
-        {
-          "date": "2026-09-03",
-          "open": 48.4,
-          "high": 48.55,
-          "low": 45.75,
-          "close": 45.8,
-          "volume": 2158642
-        },
         {
           "date": "2026-09-04",
           "open": 46.3,
@@ -13286,7 +13278,15 @@
           "high": 43.65,
           "low": 39.8,
           "close": 43.65,
-          "volume": 4301595
+          "volume": 4272004
+        },
+        {
+          "date": "2026-12-04",
+          "open": 43.5,
+          "high": 43.75,
+          "low": 41.3,
+          "close": 42.75,
+          "volume": 6377151
         }
       ],
       "dividends": [
@@ -13328,24 +13328,16 @@
       "fundamentals": {
         "long_name": "Hon Hai Precision Industry Co., Ltd.",
         "industry": "Electronic Components",
-        "pe": 13.9,
-        "dividend_yield": 3.2,
+        "pe": 13.6,
+        "dividend_yield": 3.15,
         "eps": 16.42,
         "revenue": 10267433893888,
         "gross_margin": 6.04,
         "profit_margin": 2.27,
         "roe": 13.49,
-        "market_cap": 3208931966976
+        "market_cap": 3138560720896
       },
       "price_history": [
-        {
-          "date": "2026-09-03",
-          "open": 253.5,
-          "high": 254.5,
-          "low": 247.5,
-          "close": 247.5,
-          "volume": 28712515
-        },
         {
           "date": "2026-09-04",
           "open": 252.5,
@@ -13832,7 +13824,15 @@
           "high": 229.0,
           "low": 223.0,
           "close": 228.0,
-          "volume": 25554714
+          "volume": 25304553
+        },
+        {
+          "date": "2026-12-04",
+          "open": 229.0,
+          "high": 229.5,
+          "low": 223.0,
+          "close": 223.0,
+          "volume": 22910451
         }
       ],
       "dividends": [
@@ -13874,24 +13874,16 @@
       "fundamentals": {
         "long_name": "TCC Group Holdings Co., Ltd.",
         "industry": "Building Materials",
-        "pe": 86.2,
-        "dividend_yield": 3.19,
+        "pe": 85.2,
+        "dividend_yield": 3.2,
         "eps": 0.29,
         "revenue": 152949424128,
         "gross_margin": 18.77,
         "profit_margin": 1.77,
         "roe": 2.17,
-        "market_cap": 187329544192
+        "market_cap": 185081593856
       },
       "price_history": [
-        {
-          "date": "2026-09-03",
-          "open": 24.85,
-          "high": 24.95,
-          "low": 24.4,
-          "close": 24.45,
-          "volume": 23920611
-        },
         {
           "date": "2026-09-04",
           "open": 24.6,
@@ -14378,7 +14370,15 @@
           "high": 25.1,
           "low": 24.8,
           "close": 25.0,
-          "volume": 10976938
+          "volume": 10948346
+        },
+        {
+          "date": "2026-12-04",
+          "open": 24.95,
+          "high": 25.25,
+          "low": 24.65,
+          "close": 24.7,
+          "volume": 21833634
         }
       ],
       "dividends": [
@@ -14420,24 +14420,16 @@
       "fundamentals": {
         "long_name": "TSRC Corporation",
         "industry": "Specialty Chemicals",
-        "pe": 7.0,
-        "dividend_yield": 1.34,
+        "pe": 6.9,
+        "dividend_yield": 1.3,
         "eps": 2.94,
         "revenue": 41389629440,
         "gross_margin": 13.89,
         "profit_margin": 5.68,
         "roe": 11.73,
-        "market_cap": 17092196352
+        "market_cap": 16720626688
       },
       "price_history": [
-        {
-          "date": "2026-09-03",
-          "open": 28.2,
-          "high": 28.9,
-          "low": 27.9,
-          "close": 27.95,
-          "volume": 4427881
-        },
         {
           "date": "2026-09-04",
           "open": 28.2,
@@ -14924,7 +14916,15 @@
           "high": 20.7,
           "low": 20.15,
           "close": 20.7,
-          "volume": 1442400
+          "volume": 1438250
+        },
+        {
+          "date": "2026-12-04",
+          "open": 20.8,
+          "high": 20.8,
+          "low": 20.2,
+          "close": 20.25,
+          "volume": 1441391
         }
       ],
       "dividends": [
@@ -14966,24 +14966,16 @@
       "fundamentals": {
         "long_name": "China Man-Made Fiber Corporation",
         "industry": "Banks - Regional",
-        "pe": 17.1,
+        "pe": 16.4,
         "dividend_yield": 0.0,
-        "eps": 0.48,
+        "eps": 0.49,
         "revenue": 46049849344,
         "gross_margin": 79.03,
         "profit_margin": 1.4,
         "roe": 8.24,
-        "market_cap": 10898238464
+        "market_cap": 10672849920
       },
       "price_history": [
-        {
-          "date": "2026-09-03",
-          "open": 10.85,
-          "high": 11.25,
-          "low": 10.65,
-          "close": 10.7,
-          "volume": 20372158
-        },
         {
           "date": "2026-09-04",
           "open": 10.8,
@@ -15470,7 +15462,15 @@
           "high": 8.22,
           "low": 7.94,
           "close": 8.22,
-          "volume": 4689271
+          "volume": 4680731
+        },
+        {
+          "date": "2026-12-04",
+          "open": 8.3,
+          "high": 8.33,
+          "low": 8.04,
+          "close": 8.05,
+          "volume": 5050129
         }
       ],
       "dividends": [
@@ -15504,24 +15504,16 @@
       "fundamentals": {
         "long_name": "Uni-President Enterprises Corp.",
         "industry": "Packaged Foods",
-        "pe": 18.3,
-        "dividend_yield": 3.96,
-        "eps": 4.2,
+        "pe": 17.8,
+        "dividend_yield": 3.91,
+        "eps": 4.26,
         "revenue": 694704930816,
         "gross_margin": 33.06,
         "profit_margin": 3.45,
         "roe": 16.95,
-        "market_cap": 435810566144
+        "market_cap": 430128529408
       },
       "price_history": [
-        {
-          "date": "2026-09-03",
-          "open": 76.6,
-          "high": 76.6,
-          "low": 75.6,
-          "close": 75.6,
-          "volume": 6884317
-        },
         {
           "date": "2026-09-04",
           "open": 75.8,
@@ -16008,7 +16000,15 @@
           "high": 76.8,
           "low": 75.2,
           "close": 76.7,
-          "volume": 6234375
+          "volume": 6205496
+        },
+        {
+          "date": "2026-12-04",
+          "open": 77.0,
+          "high": 77.0,
+          "low": 75.6,
+          "close": 75.7,
+          "volume": 4210432
         }
       ],
       "dividends": [
@@ -16050,7 +16050,7 @@
       "fundamentals": {
         "long_name": "UPAMC NYSE FANG+ ETF",
         "industry": null,
-        "pe": 23.3,
+        "pe": 22.5,
         "dividend_yield": 0.0,
         "eps": null,
         "revenue": null,
@@ -16060,14 +16060,6 @@
         "market_cap": null
       },
       "price_history": [
-        {
-          "date": "2026-09-03",
-          "open": 138.5,
-          "high": 138.9,
-          "low": 138.15,
-          "close": 138.25,
-          "volume": 317459
-        },
         {
           "date": "2026-09-04",
           "open": 140.95,
@@ -16541,12 +16533,28 @@
           "volume": 1422653
         },
         {
+          "date": "2026-12-02",
+          "open": 132.2,
+          "high": 132.25,
+          "low": 130.9,
+          "close": 130.95,
+          "volume": 2331129
+        },
+        {
           "date": "2026-12-03",
           "open": 130.95,
           "high": 132.25,
           "low": 130.75,
           "close": 132.0,
-          "volume": 2196850
+          "volume": 2159582
+        },
+        {
+          "date": "2026-12-04",
+          "open": 131.2,
+          "high": 131.2,
+          "low": 127.65,
+          "close": 127.65,
+          "volume": 1464032
         }
       ],
       "dividends": []
@@ -16554,23 +16562,23 @@
   },
   "highlight": {
     "top_gainer": {
-      "code": "2328",
-      "name": "廣宇",
-      "pct": 9.94962216624684
+      "code": "2892",
+      "name": "第一金",
+      "pct": 0.2638522427440671
     },
     "top_loser": {
-      "code": "2886",
-      "name": "兆豐金",
-      "pct": -2.0408163265306123
+      "code": "2301",
+      "name": "光寶科",
+      "pct": -5.217391304347826
     }
   },
   "hot_move_threshold": 5.0,
   "summary": {
-    "total_value": 209950.0,
+    "total_value": 205050.0,
     "total_cost": 210150.0,
-    "total_pl": -200.0,
-    "total_pl_pct": -0.09517011658339282,
+    "total_pl": -5100.0,
+    "total_pl_pct": -2.426837972876517,
     "position_count": 3,
-    "up_ratio": 73.07692307692307
+    "up_ratio": 3.8461538461538463
   }
 }
