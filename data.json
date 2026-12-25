@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24 21:41:44",
-  "data_date": "2026-12-24",
+  "generated_at": "2026-12-25 21:33:04",
+  "data_date": "2026-12-25",
   "holdings": [
     {
       "code": "3231",
@@ -14,7 +14,7 @@
       "pl": 200.0,
       "pl_pct": 0.3412969283276451,
       "pe": 10.4,
-      "dividend_yield": 3.83
+      "dividend_yield": 3.74
     },
     {
       "code": "2330",
@@ -28,7 +28,7 @@
       "pl": -14750.0,
       "pl_pct": -12.215320910973086,
       "pe": 21.8,
-      "dividend_yield": 1.26
+      "dividend_yield": 1.23
     },
     {
       "code": "6770",
@@ -54,7 +54,7 @@
       "change": 14.0,
       "pct": 6.965174129353234,
       "pe": 22.1,
-      "dividend_yield": 4.98
+      "dividend_yield": 4.65
     },
     {
       "code": "1101",
@@ -64,7 +64,7 @@
       "change": 0.8000000000000007,
       "pct": 3.4115138592750567,
       "pe": 83.6,
-      "dividend_yield": 3.41
+      "dividend_yield": 3.3
     },
     {
       "code": "2317",
@@ -74,7 +74,7 @@
       "change": 5.5,
       "pct": 2.5056947608200453,
       "pe": 13.7,
-      "dividend_yield": 3.27
+      "dividend_yield": 3.19
     },
     {
       "code": "2891",
@@ -84,7 +84,7 @@
       "change": 1.1999999999999957,
       "pct": 2.173913043478253,
       "pe": 13.5,
-      "dividend_yield": 4.53
+      "dividend_yield": 4.43
     },
     {
       "code": "2103",
@@ -93,8 +93,8 @@
       "price": 20.4,
       "change": 0.3999999999999986,
       "pct": 1.9999999999999927,
-      "pe": 7.2,
-      "dividend_yield": 1.35
+      "pe": 7.1,
+      "dividend_yield": 1.32
     },
     {
       "code": "00757",
@@ -114,7 +114,7 @@
       "change": 1.2999999999999972,
       "pct": 1.3800424628450076,
       "pe": 10.7,
-      "dividend_yield": 3.72
+      "dividend_yield": 3.66
     },
     {
       "code": "2328",
@@ -124,7 +124,7 @@
       "change": 0.5500000000000043,
       "pct": 1.2672811059907931,
       "pe": 118.8,
-      "dividend_yield": 2.07
+      "dividend_yield": 2.05
     },
     {
       "code": "2327",
@@ -134,7 +134,7 @@
       "change": 4.0,
       "pct": 1.2539184952978055,
       "pe": 18.4,
-      "dividend_yield": 1.88
+      "dividend_yield": 1.86
     },
     {
       "code": "2356",
@@ -143,8 +143,8 @@
       "price": 40.0,
       "change": 0.20000000000000284,
       "pct": 0.5025125628140775,
-      "pe": 13.1,
-      "dividend_yield": 5.03
+      "pe": 13.2,
+      "dividend_yield": 5.0
     },
     {
       "code": "2615",
@@ -154,7 +154,7 @@
       "change": 0.5,
       "pct": 0.4878048780487805,
       "pe": 5.7,
-      "dividend_yield": 2.93
+      "dividend_yield": 2.91
     },
     {
       "code": "2609",
@@ -164,7 +164,7 @@
       "change": 0.19999999999999574,
       "pct": 0.33222591362125536,
       "pe": 7.5,
-      "dividend_yield": 3.32
+      "dividend_yield": 3.31
     },
     {
       "code": "2303",
@@ -174,7 +174,7 @@
       "change": 0.20000000000000284,
       "pct": 0.2436053593179085,
       "pe": 12.3,
-      "dividend_yield": 3.18
+      "dividend_yield": 3.17
     },
     {
       "code": "2324",
@@ -184,7 +184,7 @@
       "change": 0.05000000000000071,
       "pct": 0.19267822736031104,
       "pe": 12.5,
-      "dividend_yield": 4.24
+      "dividend_yield": 4.23
     },
     {
       "code": "2886",
@@ -214,7 +214,7 @@
       "change": -0.5,
       "pct": -0.1949317738791423,
       "pe": 7.0,
-      "dividend_yield": 6.24
+      "dividend_yield": 6.25
     },
     {
       "code": "2801",
@@ -224,7 +224,7 @@
       "change": -0.05000000000000071,
       "pct": -0.21739130434782916,
       "pe": 15.1,
-      "dividend_yield": 3.48
+      "dividend_yield": 3.49
     },
     {
       "code": "2618",
@@ -234,7 +234,7 @@
       "change": -0.10000000000000142,
       "pct": -0.2188183807439856,
       "pe": 9.3,
-      "dividend_yield": 4.38
+      "dividend_yield": 4.39
     },
     {
       "code": "2892",
@@ -244,7 +244,7 @@
       "change": -0.10000000000000142,
       "pct": -0.3062787136294071,
       "pe": 14.9,
-      "dividend_yield": 3.98
+      "dividend_yield": 3.99
     },
     {
       "code": "6116",
@@ -264,7 +264,7 @@
       "change": -0.10000000000000142,
       "pct": -0.47505938242280954,
       "pe": 8.8,
-      "dividend_yield": 3.87
+      "dividend_yield": 3.89
     },
     {
       "code": "1718",
@@ -284,7 +284,7 @@
       "change": -0.3000000000000007,
       "pct": -0.9771986970684062,
       "pe": 17.6,
-      "dividend_yield": 3.26
+      "dividend_yield": 3.29
     },
     {
       "code": "2409",
@@ -294,7 +294,7 @@
       "change": -0.3000000000000007,
       "pct": -1.3953488372093057,
       "pe": 265.0,
-      "dividend_yield": 1.86
+      "dividend_yield": 1.89
     },
     {
       "code": "2344",
@@ -303,8 +303,8 @@
       "price": 98.1,
       "change": -1.9000000000000057,
       "pct": -1.900000000000006,
-      "pe": 6.0,
-      "dividend_yield": 2.5
+      "pe": 6.1,
+      "dividend_yield": 2.55
     }
   ],
   "indices": [
@@ -326,11 +326,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-08-18",
-      "total_value": 226250.0,
-      "total_pl_pct": 7.661194384963121
-    },
     {
       "date": "2026-08-19",
       "total_value": 223600.0,
@@ -775,6 +770,11 @@
       "date": "2026-12-24",
       "total_value": 188125.0,
       "total_pl_pct": -10.480609088746133
+    },
+    {
+      "date": "2026-12-25",
+      "total_value": 188125.0,
+      "total_pl_pct": -10.480609088746133
     }
   ],
   "details": {
@@ -783,7 +783,7 @@
         "long_name": "Wistron Corporation",
         "industry": "Computer Hardware",
         "pe": 10.4,
-        "dividend_yield": 3.83,
+        "dividend_yield": 3.74,
         "eps": 14.17,
         "revenue": 3611776778240,
         "gross_margin": 5.62,
@@ -1286,7 +1286,7 @@
           "high": 147.5,
           "low": 143.0,
           "close": 147.0,
-          "volume": 15783888
+          "volume": 15745534
         }
       ],
       "dividends": [
@@ -1329,7 +1329,7 @@
         "long_name": "Taiwan Semiconductor Manufacturing Company Limited",
         "industry": "Semiconductors",
         "pe": 21.8,
-        "dividend_yield": 1.26,
+        "dividend_yield": 1.23,
         "eps": 97.47,
         "revenue": 4944817553408,
         "gross_margin": 65.85,
@@ -1832,7 +1832,7 @@
           "high": 2140.0,
           "low": 2095.0,
           "close": 2120.0,
-          "volume": 14446983
+          "volume": 13556200
         }
       ],
       "dividends": [
@@ -2378,7 +2378,7 @@
           "high": 48.1,
           "low": 45.9,
           "close": 46.65,
-          "volume": 44139733
+          "volume": 44021889
         }
       ],
       "dividends": [
@@ -2412,9 +2412,9 @@
       "fundamentals": {
         "long_name": "Winbond Electronics Corporation",
         "industry": "Semiconductors",
-        "pe": 6.0,
-        "dividend_yield": 2.5,
-        "eps": 16.32,
+        "pe": 6.1,
+        "dividend_yield": 2.55,
+        "eps": 16.0,
         "revenue": 207052210176,
         "gross_margin": 62.45,
         "profit_margin": 35.39,
@@ -2916,7 +2916,7 @@
           "high": 103.0,
           "low": 97.9,
           "close": 98.1,
-          "volume": 50843256
+          "volume": 50501146
         }
       ],
       "dividends": [
@@ -2959,7 +2959,7 @@
         "long_name": "United Microelectronics Corporation",
         "industry": "Semiconductors",
         "pe": 12.3,
-        "dividend_yield": 3.18,
+        "dividend_yield": 3.17,
         "eps": 6.7,
         "revenue": 265819226112,
         "gross_margin": 31.71,
@@ -3462,7 +3462,7 @@
           "high": 83.7,
           "low": 81.3,
           "close": 82.3,
-          "volume": 58202675
+          "volume": 57869245
         }
       ],
       "dividends": [
@@ -3505,7 +3505,7 @@
         "long_name": "Evergreen Marine Corporation (Taiwan) Ltd.",
         "industry": "Marine Shipping",
         "pe": 7.0,
-        "dividend_yield": 6.24,
+        "dividend_yield": 6.25,
         "eps": 36.66,
         "revenue": 424142077952,
         "gross_margin": 25.74,
@@ -4008,7 +4008,7 @@
           "high": 259.5,
           "low": 255.5,
           "close": 256.0,
-          "volume": 4854259
+          "volume": 4821157
         }
       ],
       "dividends": [
@@ -4051,7 +4051,7 @@
         "long_name": "Yang Ming Marine Transport Corporation",
         "industry": "Marine Shipping",
         "pe": 7.5,
-        "dividend_yield": 3.32,
+        "dividend_yield": 3.31,
         "eps": 8.02,
         "revenue": 186023198720,
         "gross_margin": 19.8,
@@ -4554,7 +4554,7 @@
           "high": 60.8,
           "low": 60.1,
           "close": 60.4,
-          "volume": 8391708
+          "volume": 8349796
         }
       ],
       "dividends": [
@@ -4597,7 +4597,7 @@
         "long_name": "Wan Hai Lines Ltd.",
         "industry": "Marine Shipping",
         "pe": 5.7,
-        "dividend_yield": 2.93,
+        "dividend_yield": 2.91,
         "eps": 18.16,
         "revenue": 169538224128,
         "gross_margin": 33.66,
@@ -5100,7 +5100,7 @@
           "high": 103.5,
           "low": 102.5,
           "close": 103.0,
-          "volume": 2964090
+          "volume": 2940462
         }
       ],
       "dividends": [
@@ -5143,7 +5143,7 @@
         "long_name": "EVA Airways Corp.",
         "industry": "Airlines",
         "pe": 9.3,
-        "dividend_yield": 4.38,
+        "dividend_yield": 4.39,
         "eps": 4.88,
         "revenue": 252026191872,
         "gross_margin": 20.81,
@@ -5646,7 +5646,7 @@
           "high": 46.65,
           "low": 45.1,
           "close": 45.6,
-          "volume": 42683085
+          "volume": 42658913
         }
       ],
       "dividends": [
@@ -5689,7 +5689,7 @@
         "long_name": "China Airlines, Ltd.",
         "industry": "Airlines",
         "pe": 8.8,
-        "dividend_yield": 3.87,
+        "dividend_yield": 3.89,
         "eps": 2.38,
         "revenue": 240101998592,
         "gross_margin": 16.66,
@@ -6192,7 +6192,7 @@
           "high": 21.35,
           "low": 20.8,
           "close": 20.95,
-          "volume": 16914472
+          "volume": 16900553
         }
       ],
       "dividends": [
@@ -6235,7 +6235,7 @@
         "long_name": "First Financial Holding Co., Ltd.",
         "industry": "Banks - Regional",
         "pe": 14.9,
-        "dividend_yield": 3.98,
+        "dividend_yield": 3.99,
         "eps": 2.18,
         "revenue": 80108478464,
         "gross_margin": 0.0,
@@ -6738,7 +6738,7 @@
           "high": 32.85,
           "low": 32.05,
           "close": 32.55,
-          "volume": 18546954
+          "volume": 18449240
         }
       ],
       "dividends": [
@@ -7284,7 +7284,7 @@
           "high": 42.85,
           "low": 41.9,
           "close": 42.7,
-          "volume": 118346650
+          "volume": 118198861
         }
       ],
       "dividends": [
@@ -7327,7 +7327,7 @@
         "long_name": "Cathay Financial Holding Co., Ltd.",
         "industry": "Insurance - Life",
         "pe": 10.7,
-        "dividend_yield": 3.72,
+        "dividend_yield": 3.66,
         "eps": 8.89,
         "revenue": 928910671872,
         "gross_margin": 27.25,
@@ -7830,7 +7830,7 @@
           "high": 96.4,
           "low": 94.7,
           "close": 95.5,
-          "volume": 16859888
+          "volume": 16850465
         }
       ],
       "dividends": [
@@ -7873,7 +7873,7 @@
         "long_name": "Chang Hwa Commercial Bank, Ltd.",
         "industry": "Banks - Regional",
         "pe": 15.1,
-        "dividend_yield": 3.48,
+        "dividend_yield": 3.49,
         "eps": 1.52,
         "revenue": 46847954944,
         "gross_margin": 0.0,
@@ -8376,7 +8376,7 @@
           "high": 23.2,
           "low": 22.85,
           "close": 22.95,
-          "volume": 13442264
+          "volume": 13326818
         }
       ],
       "dividends": [
@@ -8419,7 +8419,7 @@
         "long_name": "CTBC Financial Holding Co., Ltd.",
         "industry": "Banks - Regional",
         "pe": 13.5,
-        "dividend_yield": 4.53,
+        "dividend_yield": 4.43,
         "eps": 4.17,
         "revenue": 564932968448,
         "gross_margin": 68.07,
@@ -8922,7 +8922,7 @@
           "high": 56.8,
           "low": 55.4,
           "close": 56.4,
-          "volume": 200214726
+          "volume": 200078808
         }
       ],
       "dividends": [
@@ -9468,7 +9468,7 @@
           "high": 11.0,
           "low": 10.7,
           "close": 10.75,
-          "volume": 13086977
+          "volume": 13066888
         }
       ],
       "dividends": [
@@ -9507,7 +9507,7 @@
         "long_name": "AUO Corporation",
         "industry": "Electronic Components",
         "pe": 265.0,
-        "dividend_yield": 1.86,
+        "dividend_yield": 1.89,
         "eps": 0.08,
         "revenue": 276939538432,
         "gross_margin": 11.46,
@@ -10010,7 +10010,7 @@
           "high": 22.1,
           "low": 20.8,
           "close": 21.2,
-          "volume": 78290599
+          "volume": 78271398
         }
       ],
       "dividends": [
@@ -10053,7 +10053,7 @@
         "long_name": "Innolux Corporation",
         "industry": "Electronic Components",
         "pe": 17.6,
-        "dividend_yield": 3.26,
+        "dividend_yield": 3.29,
         "eps": 1.73,
         "revenue": 244664320000,
         "gross_margin": 13.32,
@@ -10556,7 +10556,7 @@
           "high": 31.4,
           "low": 29.9,
           "close": 30.4,
-          "volume": 59705443
+          "volume": 59598131
         }
       ],
       "dividends": [
@@ -10599,7 +10599,7 @@
         "long_name": "Compal Electronics, Inc.",
         "industry": "Computer Hardware",
         "pe": 12.5,
-        "dividend_yield": 4.24,
+        "dividend_yield": 4.23,
         "eps": 2.08,
         "revenue": 873227812864,
         "gross_margin": 4.96,
@@ -11102,7 +11102,7 @@
           "high": 26.2,
           "low": 25.8,
           "close": 26.0,
-          "volume": 18701642
+          "volume": 18671113
         }
       ],
       "dividends": [
@@ -11144,9 +11144,9 @@
       "fundamentals": {
         "long_name": "Inventec Corporation",
         "industry": "Computer Hardware",
-        "pe": 13.1,
-        "dividend_yield": 5.03,
-        "eps": 3.06,
+        "pe": 13.2,
+        "dividend_yield": 5.0,
+        "eps": 3.03,
         "revenue": 913554472960,
         "gross_margin": 4.58,
         "profit_margin": 1.2,
@@ -11648,7 +11648,7 @@
           "high": 40.6,
           "low": 39.95,
           "close": 40.0,
-          "volume": 4788457
+          "volume": 4773310
         }
       ],
       "dividends": [
@@ -11691,7 +11691,7 @@
         "long_name": "Lite-On Technology Corporation",
         "industry": "Computer Hardware",
         "pe": 22.1,
-        "dividend_yield": 4.98,
+        "dividend_yield": 4.65,
         "eps": 9.72,
         "revenue": 197870174208,
         "gross_margin": 24.39,
@@ -12194,7 +12194,7 @@
           "high": 216.5,
           "low": 206.5,
           "close": 215.0,
-          "volume": 17917658
+          "volume": 17764713
         }
       ],
       "dividends": [
@@ -12237,7 +12237,7 @@
         "long_name": "Yageo Corporation",
         "industry": "Electronic Components",
         "pe": 18.4,
-        "dividend_yield": 1.88,
+        "dividend_yield": 1.86,
         "eps": 17.55,
         "revenue": 168121729024,
         "gross_margin": 38.89,
@@ -12740,7 +12740,7 @@
           "high": 329.0,
           "low": 315.0,
           "close": 323.0,
-          "volume": 15857795
+          "volume": 15618027
         }
       ],
       "dividends": [
@@ -12783,7 +12783,7 @@
         "long_name": "Pan-International Industrial Corp.",
         "industry": "Electronic Components",
         "pe": 118.8,
-        "dividend_yield": 2.07,
+        "dividend_yield": 2.05,
         "eps": 0.37,
         "revenue": 21233301504,
         "gross_margin": 9.52,
@@ -13286,7 +13286,7 @@
           "high": 45.0,
           "low": 43.0,
           "close": 43.95,
-          "volume": 5203844
+          "volume": 5188097
         }
       ],
       "dividends": [
@@ -13329,7 +13329,7 @@
         "long_name": "Hon Hai Precision Industry Co., Ltd.",
         "industry": "Electronic Components",
         "pe": 13.7,
-        "dividend_yield": 3.27,
+        "dividend_yield": 3.19,
         "eps": 16.42,
         "revenue": 10267433893888,
         "gross_margin": 6.04,
@@ -13832,7 +13832,7 @@
           "high": 225.0,
           "low": 219.0,
           "close": 225.0,
-          "volume": 24207915
+          "volume": 23891589
         }
       ],
       "dividends": [
@@ -13875,7 +13875,7 @@
         "long_name": "TCC Group Holdings Co., Ltd.",
         "industry": "Building Materials",
         "pe": 83.6,
-        "dividend_yield": 3.41,
+        "dividend_yield": 3.3,
         "eps": 0.29,
         "revenue": 152949424128,
         "gross_margin": 18.77,
@@ -14378,7 +14378,7 @@
           "high": 24.35,
           "low": 23.9,
           "close": 24.25,
-          "volume": 21544192
+          "volume": 21485970
         }
       ],
       "dividends": [
@@ -14420,9 +14420,9 @@
       "fundamentals": {
         "long_name": "TSRC Corporation",
         "industry": "Specialty Chemicals",
-        "pe": 7.2,
-        "dividend_yield": 1.35,
-        "eps": 2.83,
+        "pe": 7.1,
+        "dividend_yield": 1.32,
+        "eps": 2.89,
         "revenue": 41389629440,
         "gross_margin": 13.89,
         "profit_margin": 5.68,
@@ -14924,7 +14924,7 @@
           "high": 20.4,
           "low": 19.95,
           "close": 20.4,
-          "volume": 1052528
+          "volume": 1050101
         }
       ],
       "dividends": [
@@ -15470,7 +15470,7 @@
           "high": 7.64,
           "low": 7.48,
           "close": 7.51,
-          "volume": 2586620
+          "volume": 2576969
         }
       ],
       "dividends": [
@@ -16008,7 +16008,7 @@
           "high": 77.4,
           "low": 76.3,
           "close": 77.0,
-          "volume": 8005947
+          "volume": 7984249
         }
       ],
       "dividends": [
@@ -16554,7 +16554,7 @@
           "high": 138.95,
           "low": 138.25,
           "close": 138.85,
-          "volume": 559412
+          "volume": 511302
         }
       ],
       "dividends": []
